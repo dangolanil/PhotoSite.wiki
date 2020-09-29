@@ -18,38 +18,52 @@ This is a simple Photo Site application in Ruby on Rails which is deployed in AW
 S3 bucket has been used in this project to store all the photo files used in this project. Below is the step wise procedure on how to set up the S3 bucket.
 
 Step 1: Open the AWS Console
-![Open Console](https://drive.google.com/file/d/1kKST8az2b0IwYFndcwfJRUCZz4daF5-X/view?usp=sharing)
+![1](https://user-images.githubusercontent.com/12026879/94573243-c01beb00-0226-11eb-8013-764a406d8354.png)
 
 Step 2: Select S3 under Storage category
-
+![2](https://user-images.githubusercontent.com/12026879/94573349-db86f600-0226-11eb-8b88-24730360c073.png)
 Step 3: Click on Create bucket button
-
+![3](https://user-images.githubusercontent.com/12026879/94573360-de81e680-0226-11eb-9044-83e25ecb14b5.png)
 Step 4: Enter a bucket name
-
+![4](https://user-images.githubusercontent.com/12026879/94573367-e0e44080-0226-11eb-825a-7b522c2b6c5b.png)
 
 Step 5: Click on create
+![5](https://user-images.githubusercontent.com/12026879/94573376-e3df3100-0226-11eb-9ef0-1de8c30d2cbf.png)
 
-
-Step 6: Click on upload button to upload the files
-
+Step 6: Click on the bucket created then click on upload button to upload the files
+![6](https://user-images.githubusercontent.com/12026879/94573395-e6da2180-0226-11eb-8a2a-122c598ea817.png)
+![7](https://user-images.githubusercontent.com/12026879/94573569-138e3900-0227-11eb-95d7-01c1a96f4010.png)
 Step 7: Add the files that need to be uploaded
 
-
+![8](https://user-images.githubusercontent.com/12026879/94573592-18eb8380-0227-11eb-8fdb-d90ce5955538.png)
 
 Step 8: Once all the files are uploaded, click on a file and then go to Permissions section and click on the radio button in the Public access section.
-
-
+![9](https://user-images.githubusercontent.com/12026879/94573613-1db03780-0227-11eb-858a-d5233ff10dc6.png)
+![10](https://user-images.githubusercontent.com/12026879/94573631-2274eb80-0227-11eb-817b-67f3161cfd40.png)
+![11](https://user-images.githubusercontent.com/12026879/94573652-26087280-0227-11eb-8c24-306ea9fb219d.png)
+![13](https://user-images.githubusercontent.com/12026879/94573677-2b65bd00-0227-11eb-872c-9b520bb48d72.png)
 Step 9: Then click on the check box next to Read Object and click on save.
+![14](https://user-images.githubusercontent.com/12026879/94573691-30c30780-0227-11eb-851b-225003491e7c.png)
 
 Step 10: Now click on the bucket on the top left corner and click on Permissions tab and click on edit.
+![17](https://user-images.githubusercontent.com/12026879/94573717-34ef2500-0227-11eb-884c-897348d90b5f.png)
+![18](https://user-images.githubusercontent.com/12026879/94573738-39b3d900-0227-11eb-8524-ac595d6a3000.png)
+![19](https://user-images.githubusercontent.com/12026879/94573755-3f112380-0227-11eb-8b53-14b803f4e6cf.png)
+![20](https://user-images.githubusercontent.com/12026879/94573777-446e6e00-0227-11eb-86d2-b6a363976529.png)
 
 Step 11:  Uncheck the check box next to Block all public access and click on save.
+![21](https://user-images.githubusercontent.com/12026879/94573782-45070480-0227-11eb-8c6d-4c762687e892.png)
 
 Step 12: Now, type confirm and press confirm button.
-
+![22](https://user-images.githubusercontent.com/12026879/94573785-459f9b00-0227-11eb-9594-049e6195de29.png)
 Step 13: Public access has been granted now.
-
+![23](https://user-images.githubusercontent.com/12026879/94573789-459f9b00-0227-11eb-91b8-ea052c527c6a.png)
 Step 14: Now click on the file and go to Overview and click on the Object URL. The image should be displayed.
+
+![24](https://user-images.githubusercontent.com/12026879/94573791-46383180-0227-11eb-9892-96a5361a2a95.png)
+![25](https://user-images.githubusercontent.com/12026879/94573794-46d0c800-0227-11eb-8dab-32ebc6f5dd63.png)
+![26](https://user-images.githubusercontent.com/12026879/94573796-46d0c800-0227-11eb-94c8-b4ed4f87169c.png)
+![27](https://user-images.githubusercontent.com/12026879/94573798-47695e80-0227-11eb-8c24-b144d5a9735d.png)
 
 
 
