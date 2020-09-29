@@ -70,40 +70,37 @@ Step 14: Now click on the file and go to Overview and click on the Object URL. T
 # How to Create EC2 Instance
 Below are the steps that need to be followed to create and AWS EC2 instance.
 
-
-
-
-
-
-
-
 Step 1: Go to  AWS Console and click on Launch Instance
+![EC2-1](https://user-images.githubusercontent.com/12026879/94575308-f5c1d380-0228-11eb-94de-0242dee15ed4.png)
 
 Step 2: Select the Ubuntu Server 20.04 LTS AMI
 
-
+![EC2-2](https://user-images.githubusercontent.com/12026879/94575315-f8242d80-0228-11eb-850b-5ec83533178f.png)
 
 
 Step 3: Click on Launch
-
+![EC2-3](https://user-images.githubusercontent.com/12026879/94575319-f9555a80-0228-11eb-9c2d-3e3b302afd45.png)
 
 Step 4: Edit the Configure Security Groups and click on Review and Launch
-
+![EC2-4](https://user-images.githubusercontent.com/12026879/94575322-f9555a80-0228-11eb-9aec-c757dd9b6e7f.png)
 Step 5: Now Click on Create a new pair key, provide a name for the key pair and click on download key pair.
-
+![EC2-5](https://user-images.githubusercontent.com/12026879/94575323-f9edf100-0228-11eb-97fc-97fc8105bc43.png)
+![EC2-6](https://user-images.githubusercontent.com/12026879/94575325-fa868780-0228-11eb-80fa-a6ad09eac1b6.png)
+![EC2-7](https://user-images.githubusercontent.com/12026879/94575327-fa868780-0228-11eb-9fc8-a8f07018e7d8.png)
 
 
 Step 6: After downloading, select Choose an existing pair and Select the new downloaded key pair and click on launch Instances.
-
+![EC2-8](https://user-images.githubusercontent.com/12026879/94575329-fb1f1e00-0228-11eb-9808-844e97dac406.png)
 Step 7: Instance has been successfully launched.
-
+![EC2-9](https://user-images.githubusercontent.com/12026879/94575330-fbb7b480-0228-11eb-871f-bd60e0ed3772.png)
 Step 8: Click on view Instances
-
+![EC2-10](https://user-images.githubusercontent.com/12026879/94575331-fbb7b480-0228-11eb-9412-a90f6b1c04a5.png)
 Step 9: Select the Instance created and click on connect.
+![EC2-11](https://user-images.githubusercontent.com/12026879/94575336-fce8e180-0228-11eb-957e-87b7139dab48.png)
 
 Step 10:  Copy the ssh link from SSH client tab and run the command in the terminal. This will successfully launch the new Ubuntu Instance.
 
-
+![Instance Connect](https://user-images.githubusercontent.com/12026879/94575339-fce8e180-0228-11eb-9c38-b7f08f67dc59.png)
 # Working with Docker
 
 ## Creating docker image and pushing it to Docker
