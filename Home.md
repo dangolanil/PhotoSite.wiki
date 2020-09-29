@@ -174,11 +174,11 @@ Now, we have to follow the previously mentioned steps to configure the instance.
 When an instance reboots, the IP address of that instance changes and therefore, we need to find the new public IPv4 to access the app. For this, we use Elastic IP.
 
 First, Click on Elastic IPs under Network and Security Category.
-
+![EIP-1](https://user-images.githubusercontent.com/12026879/94576372-1d656b80-022a-11eb-9ae1-8c5216af082c.png)
 Now, choose the Elastic IP just created and click on ‘Action’. Then click on the ‘Associate Elastic IP Address’ option.
-
+![EIP-2](https://user-images.githubusercontent.com/12026879/94576377-1dfe0200-022a-11eb-9964-d248691b2c7c.png)
 
 Now, choose the instance that needs to be binded with the Elastic IP Address and click on Associate.
-
+![EIP-3](https://user-images.githubusercontent.com/12026879/94576381-1e969880-022a-11eb-9673-40aa195972c6.png)
 The app can now be accessed using the Elastic IP.
 
