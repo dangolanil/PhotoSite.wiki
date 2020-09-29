@@ -154,7 +154,11 @@ https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-o
 # Things that are not working
 
 In this project, the coding and implementation of the photosite app is working properly as it was successfully run in the local machine. Setting up S3 Bucket and EC2 instances were successful as well. However, while deploying the project in the instance, there were few errors due to which deployment and execution of the project in the EC2 instance was not successful.
-# App Demonstration
+
+# Video Demonstration
+[Creating S3 bucket](https://www.youtube.com/watch?v=_645rgZ1gwI)
+
+[Connecting to EC2 Instance](https://www.youtube.com/watch?v=bnDpFneveFc)
 # What happens when an instance stops running? What shall I do?
 
 When an instance stops, the environment and the data we have are lost due to which we need to follow all the previously mentioned steps to set up the instances again.
