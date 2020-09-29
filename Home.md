@@ -156,6 +156,12 @@ https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-o
 In this project, the coding and implementation of the photosite app is working properly as it was successfully run in the local machine. Setting up S3 Bucket and EC2 instances were successful as well. However, while deploying the project in the instance, there were few errors due to which deployment and execution of the project in the EC2 instance was not successful.
 
 # Video Demonstration
+
+[Application Demo 1](https://www.youtube.com/watch?v=ibGFE3i5lws)
+
+[Application Demo 2](https://youtu.be/gxjJENRyWyY)
+
+
 [Creating S3 bucket](https://www.youtube.com/watch?v=_645rgZ1gwI)
 
 [Connecting to EC2 Instance](https://www.youtube.com/watch?v=bnDpFneveFc)
