@@ -159,14 +159,14 @@ In this project, the coding and implementation of the photosite app is working p
 
 When an instance stops, the environment and the data we have are lost due to which we need to follow all the previously mentioned steps to set up the instances again.
  In order to avoid re-set up of the environment and data, our own AMI can be created.
-
+![instancestop-1](https://user-images.githubusercontent.com/12026879/94576096-d2e3ef00-0229-11eb-9345-7e4273d9c16e.png)
 For this, select the instance, click on Action dropdown and select Image. Then click on create image.
-
+![instancestop-2](https://user-images.githubusercontent.com/12026879/94576106-d4adb280-0229-11eb-84e0-63c0285f84ee.png)
 This will take us to the page where we provide the name of the image then finally create the image.
 Now, to access the image we need to click on AMI under Images in the left side of the screen like shown below.
-
+![instancestop-3](https://user-images.githubusercontent.com/12026879/94576111-d5464900-0229-11eb-93cc-ad0e07e68d49.png)
 Clicking on AMIs will take us to the page which lists all the images that have been created. Now, to create an instance with an image, select the image and click on ‘Launch’.
-
+![instancestop-4](https://user-images.githubusercontent.com/12026879/94576115-d5dedf80-0229-11eb-8891-7ac8e76d92f6.png)
 Now, we have to follow the previously mentioned steps to configure the instance. Once the instance is created, we are able to access the instance through SSH terminal.  After login in, we should be able to see the environments and files still there and therefore nothing needs to be re-downloaded.
 
 # What happens when you reboot an instance? What can be done?
